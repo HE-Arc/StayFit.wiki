@@ -1,11 +1,25 @@
-# Cahier des charges (provisoire)
+# Cahier des charges 
 
 ## Introduction
 
-Cette application web est développée en relation avec le projet de développement mobile qui nous permet d'enregistrer des informations lors d'une activité physique (vitesse, temps de parcours, nombres de pas, position gps, etc...).
+Cette application web est développée en relation avec le projet de développement mobile. La partie développement mobile nous servira de client. Elle nous permettra d'enregistrer des informations lors d'une activité physique (vitesse, temps de parcours, nombres de pas, position gps, etc...). La partie web nous permettra d'afficher ces informations d'une façon plus détaillé que pour l'application, on pourra aussi y comparer nos statistiques avec nos amis et donc les motiver de terminer les défis physiques proposées avant nous. 
 
-L'application web permettra de visualiser les données sous forme de graphes et d'histogrammes. Il sera aussi possible de comparer les données de differents jours selon une plage définie. Les utilisateurs seront identifiés avec leurs compte qui est le même que celui de l'application mobile. Dans une version plus avancée, il est prévu de pouvoir ajouter des contacts et de comparer les relevés personnels avec ceux des contacts.
+Plus précisément, l'application web permettra de visualiser les données sous forme de graphes et d'histogrammes. Il sera non seulement possible de comparer les données entre utilisateurs mais aussi de comparer les données de différents jours selon une plage définie. Les utilisateurs pourront s'identifier sur la page web grâce au compte qu'ils auront créé préalablement sur le smartphone. 
 
 
 
 ## Objectifs 
+
+**Principales**
+* Stockages des données récoltées par le téléphone sur une base de donnée SQL
+* Présentation graphique des informations simple et agréable à utiliser
+* Possibilité de comparer des échantillons de données (données personnels ou autres utilisateurs)
+* Possibilité de paramétrer ces comparaisons (données personnels ou autres utilisateurs)
+* Possibilité d'ajouter, supprimer des amis et partager nos statistiques avec ceux-ci
+
+** Secondaires**
+* Etablissement d'un classement général
+* Possibilité de motiver nos amis par FitPoke (message de motivation)
+
+
+
