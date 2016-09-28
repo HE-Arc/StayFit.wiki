@@ -1,6 +1,6 @@
 # Stay Fit
-## Gygi Damien
-## Schaffo Raphaël
-## Lancelot Magnin
+Gygi Damien
+Schaffo Raphaël
+Lancelot Magnin
 
 ### Introduction
