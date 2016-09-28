@@ -17,7 +17,7 @@ Plus précisément, l'application web permettra de visualiser les données sous 
 * Possibilité de paramétrer ces comparaisons (données personnels ou autres utilisateurs)
 * Possibilité d'ajouter, supprimer des amis et partager nos statistiques avec ceux-ci
 
-** Secondaires**
+**Secondaires**
 * Etablissement d'un classement général
 * Possibilité de motiver nos amis par FitPoke (message de motivation)
 
