@@ -15,7 +15,7 @@ Plus précisément, l'application web permettra de visualiser les données sous 
 * Stockage des informations concernant l'utilisateurs qui sont mesurées et envoyées par le mobile sur une base de donnée.
 1. ID/ Mot de passe de l'utilisateur (L'utilisateur devra posséder un compte pour se connecter ou devra en créer un)
 2. Informations personnelles de l'utilisateurs (nom, prénom, âge, adresse email, poids, taille )
-3. Données mesurées d'un effort physique (distance parcouru, nombre de pas effectués, durée, calories brûlées, la date, la vitesse et **optionnel** les tracés GPS )
+3. Données mesurées d'un effort physique (distance parcouru, nombre de pas effectués, durée, calories brûlées, la date, la vitesse  **Optionnel** les tracés GPS )
 
 * Présentation graphique des informations simple et agréable à utiliser.
 1. Les informations de l'utilisateurs sont présentées sous forme de formulaire
