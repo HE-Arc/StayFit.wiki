@@ -11,7 +11,9 @@ Plus précisément, l'application web permettra de visualiser les données sous 
 ## Objectifs 
 
 **Principales**
-* Stockages des données récoltées par le téléphone sur une base de donnée SQL
+* Stockage des informations concernant l'utilisateurs mesuré et envoyé par le mobile sur une base de donnée SQL.
+** bla
+
 * Présentation graphique des informations simple et agréable à utiliser
 * Possibilité de comparer des échantillons de données (données personnels ou autres utilisateurs)
 * Possibilité de paramétrer ces comparaisons (données personnels ou autres utilisateurs)
