@@ -18,8 +18,8 @@ Plus précisément, l'application web permettra de visualiser les données sous 
 3. Données mesurées d'un effort physique (distance parcouru, nombre de pas effectués, durée, calories brûlées, la date, la vitesse  **Optionnel** les tracés GPS )
 
 * Présentation graphique des informations simple et agréable à utiliser.
-- Les informations de l'utilisateurs sont présentées sous forme de formulaire
-- Les données mesurées et stockées sont présentées sous forme de graphique(pour un effort physique précis), d'histogramme (dès qu'on compare plus de deux effort physique, tous traitant la même données sur une période t choisie) ou sous forme de données écrites (en cas de comparaison de deux efforts physique)
+1. Les informations de l'utilisateurs sont présentées sous forme de formulaire
+2. Les données mesurées et stockées sont présentées sous forme de graphique(pour un effort physique précis), d'histogramme (dès qu'on compare plus de deux effort physique, tous traitant la même données sur une période t choisie) ou sous forme de données écrites (en cas de comparaison de deux efforts physique)
 
 
 * Possibilité de comparer des échantillons de données
