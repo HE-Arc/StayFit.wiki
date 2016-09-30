@@ -35,7 +35,7 @@ Plus précisément, l'application web permettra de visualiser les données sous 
 * **Optionnel** La possibilité d'ajouter, supprimer des amis et partager nos statistiques avec ceux-ci
  * L'utilisateur peut rechercher un ami
  * L'utilisateur peut ajouter un ami/ supprimer un ami
- * L'utilisateur peut accéder à certaines données de son amis (les efforts physiques, **Optionnel ** ces réussites, médailles)
+ * L'utilisateur peut accéder à certaines données de son amis (les efforts physiques, **Optionnel** ces réussites, médailles)
 
 
 * **Optionnel** Etablissement d'un classement général, c'est à dire que tous les utilisateurs ont accès à un classement (meilleurs distance/temps)
