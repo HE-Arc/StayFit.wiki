@@ -41,5 +41,16 @@ Plus précisément, l'application web permettra de visualiser les données sous 
 * **Optionnel** Etablissement d'un classement général, c'est à dire que tous les utilisateurs ont accès à un classement (meilleurs distance/temps)
 * **Optionnel** Possibilité de motiver nos amis par FitPoke (message de motivation)
 
+### Commentaires
 
-
+> Collecter des données est hors du contexte de ce cours. Ce que je vous proposerais serait d'adopter l'angle d'attaquer suivant. Vous application est un outil de démonstration des possibilités offertes par StayFit.
+>
+> Lors que l'on découvre StayFit, il nous est possible d'utiliser l'application en tant qu'un utilisateur avancé du service. Ainsi, cet utilisateur aura déjà tout un jeu de données à consulter, visualiser voire comparer entre elles.
+>
+> Je laisserais de côté tous les aspects de réseau social qui sont très très difficile à présenter lors d'une démonstration.
+>
+> Si vous êtes capables de faire un truc top avec les données d'un utilisateur, c'est dans la poche. Dans le cas contraire, où en débarquant dans votre application on fait face à une coquille vide sans données ni rien d'utilisable directement, un utilisateur risquerait d'être déçu.
+>
+> Vendez du rêve!
+>
+> _Yoan_
